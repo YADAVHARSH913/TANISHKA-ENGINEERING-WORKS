@@ -832,7 +832,8 @@ a {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: rgba(2, 6, 23, 0.85);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -843,14 +844,15 @@ a {
   background-color: var(--bg-card);
   border: 1px solid #334155;
   border-radius: 16px;
-  max-width: 550px;
+  max-width: 560px;
   width: 100%;
   overflow: hidden;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.6);
 }
 
 .modal-img {
   position: relative;
-  height: 240px;
+  height: 250px;
 }
 
 .modal-img img {
@@ -866,14 +868,20 @@ a {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: none;
+  border: 1px solid rgba(255, 255, 255, 0.15);
   background-color: rgba(2, 6, 23, 0.85);
   color: white;
   cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal-close:hover {
+  background-color: var(--amber);
+  color: var(--bg-dark);
 }
 
 .modal-body {
-  padding: 24px;
+  padding: 26px;
 }
 
 .modal-body h3 {
@@ -888,6 +896,7 @@ a {
   border-radius: 8px;
   font-size: 13px;
   font-weight: 600;
+  color: #e2e8f0;
   margin-bottom: 14px;
 }
 

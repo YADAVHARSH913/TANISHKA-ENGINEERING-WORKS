@@ -280,11 +280,11 @@
   </a>
 
   <!-- Modal -->
-  <div id="project-modal" class="modal hidden">
+  <div id="project-modal" class="modal hidden" role="dialog" aria-modal="true">
     <div class="modal-box">
       <div class="modal-img">
         <img id="modal-img" src="" alt="Project" />
-        <button onclick="closeModal()" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+        <button onclick="closeModal()" class="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div class="modal-body">
         <span id="modal-category" class="section-tag"></span>
@@ -405,18 +405,29 @@
       });
     });
 
-    // Modal
+    // Modal Logic
+    const modal = document.getElementById('project-modal');
     function openModal(title, category, specs, desc, img) {
       document.getElementById('modal-title').textContent = title;
       document.getElementById('modal-category').textContent = category;
       document.getElementById('modal-specs').textContent = specs;
       document.getElementById('modal-desc').textContent = desc;
       document.getElementById('modal-img').src = img;
-      document.getElementById('project-modal').classList.remove('hidden');
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
     }
     function closeModal() {
-      document.getElementById('project-modal').classList.add('hidden');
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
     }
+    // Close modal on outside click or Escape key
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
     // --- FORM VALIDATION & WHATSAPP SUBMIT ---
     const form = document.getElementById('quote-form');
     const nameInput = document.getElementById('cust-name');
