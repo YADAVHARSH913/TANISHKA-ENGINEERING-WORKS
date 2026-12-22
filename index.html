@@ -4,7 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tanishka Engineering Works | Lathe, Milling, Slotter & Surface Grinding</title>
-  <!-- External CSS File Link -->
+  
+  <!-- Modern Industrial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- External CSS -->
   <link rel="stylesheet" href="style.css" />
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -28,7 +34,7 @@
   <!-- Navbar -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#" class="logo">
+      <a href="#home" class="logo">
         <div class="logo-icon"><i class="fa-solid fa-gears"></i></div>
         <div>
           <span id="nav-name" class="logo-title">Tanishka</span>
@@ -38,13 +44,13 @@
 
       <nav class="nav-links" id="nav-links">
         <a href="#home">Home</a>
-        <a href="#services">Machining & Services</a>
+        <a href="#services">Services</a>
         <a href="#projects">Our Work</a>
-        <a href="#about">Workshop Setup</a>
-        <a href="#contact" class="btn-primary btn-sm">Get a Quote</a>
+        <a href="#about">Workshop</a>
+        <a href="#contact" class="btn-primary btn-sm">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
       </nav>
 
-      <button class="mobile-menu-btn" id="mobile-menu-btn">
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
         <i class="fa-solid fa-bars"></i>
       </button>
     </div>
@@ -52,7 +58,8 @@
 
   <!-- Hero Section -->
   <section id="home" class="hero">
-    <div class="container">
+    <div class="hero-glow"></div>
+    <div class="container relative-z">
       <div class="hero-content">
         <div class="badge">
           <span class="dot"></span>
@@ -88,7 +95,7 @@
       <div class="section-header">
         <span class="section-tag">What We Do</span>
         <h2>Core Machining & Workshop Capabilities</h2>
-        <p>Reliable conventional machining and fabrication solutions for shafts and industrial machinery parts.</p>
+        <p>Reliable conventional machining and fabrication solutions for shafts, gears, and industrial machinery parts.</p>
       </div>
 
       <!-- Services Grid (Loaded from data.json) -->
@@ -154,7 +161,10 @@
       </div>
 
       <div class="machinery-box">
-        <h3>In-House Workshop Machinery</h3>
+        <div class="machinery-header">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>In-House Workshop Machinery</h3>
+        </div>
         <!-- Machinery List (Loaded from data.json) -->
         <ul class="machinery-list" id="machinery-list"></ul>
       </div>
@@ -250,7 +260,9 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <p>&copy; <span id="year"></span> <strong>Tanishka Engineering Works</strong>. All Rights Reserved.</p>
+    <div class="container">
+      <p>&copy; <span id="year"></span> <strong>Tanishka Engineering Works</strong>. All Rights Reserved. | Bhiwadi, Rajasthan</p>
+    </div>
   </footer>
 
   <!-- Modal -->
@@ -282,6 +294,10 @@
     const navLinks = document.getElementById('nav-links');
     menuBtn.addEventListener('click', () => {
       navLinks.classList.toggle('show');
+    });
+    // Close mobile menu when clicking a link
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('show'));
     });
 
     let workshopWhatsApp = "917727878227";
@@ -337,7 +353,8 @@
           <div class="project-card" data-category="${p.category}"
                onclick="openModal('${p.title.replace(/'/g, "\\'")}', '${p.machine}', '${p.specs.replace(/'/g, "\\'")}', '${p.fullDesc.replace(/'/g, "\\'")}', '${p.image}')">
             <div class="project-img">
-              <img src="${p.image}" alt="${p.title}" />
+              <img src="${p.image}" alt="${p.title}" loading="lazy" />
+              <div class="project-overlay"></div>
               <span class="project-badge">${p.machine}</span>
             </div>
             <div class="project-body">
@@ -350,7 +367,10 @@
 
         // Render Machinery List
         document.getElementById('machinery-list').innerHTML = data.machinery.map(item => `
-          <li><span>${item.name}</span> <strong>${item.capability}</strong></li>
+          <li>
+            <span><i class="fa-solid fa-circle-dot list-dot"></i> ${item.name}</span>
+            <strong>${item.capability}</strong>
+          </li>
         `).join('');
       })
       .catch(err => console.error('Error loading data.json:', err));
