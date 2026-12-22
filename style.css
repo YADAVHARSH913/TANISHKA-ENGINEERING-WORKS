@@ -696,20 +696,37 @@ a {
   background-color: var(--green);
   color: white;
   font-weight: 700;
-  padding: 14px;
-  border-radius: 8px;
-  transition: 0.3s;
+  padding: 15px;
+  border-radius: 10px;
+  transition: all 0.25s ease;
 }
 
 .btn-whatsapp:hover {
   background-color: #047857;
+  transform: translateY(-2px);
 }
 
+/* Form Box & Validation Styles */
 .form-box {
   background-color: var(--bg-dark);
   border: 1px solid var(--border-color);
   border-radius: 16px;
-  padding: 32px;
+  padding: 34px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+.form-header {
+  margin-bottom: 24px;
+}
+
+.form-header h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.form-header p {
+  font-size: 13px;
+  color: var(--text-muted);
 }
 
 .form-row {
@@ -729,21 +746,42 @@ a {
   text-transform: uppercase;
   color: var(--text-muted);
   margin-bottom: 8px;
+  letter-spacing: 0.4px;
+}
+
+.req {
+  color: var(--amber);
 }
 
 .form-group input, .form-group select, .form-group textarea {
   width: 100%;
   background-color: var(--bg-card);
   border: 1px solid #334155;
-  border-radius: 8px;
+  border-radius: 10px;
   padding: 12px 14px;
   color: var(--text-main);
+  font-family: inherit;
   font-size: 14px;
   outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
   border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+}
+
+.input-error {
+  border-color: var(--error) !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+}
+
+.error-msg {
+  display: none;
+  color: #f87171;
+  font-size: 12px;
+  margin-top: 6px;
+  font-weight: 500;
 }
 
 .form-success {
@@ -766,6 +804,27 @@ a {
   border-top: 1px solid var(--border-color);
 }
 
+/* Floating WhatsApp */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background-color: var(--green);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 6px 20px rgba(5, 150, 105, 0.45);
+  z-index: 150;
+  transition: transform 0.25s ease;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.1);
 }
 
 /* Modal */
