@@ -1,0 +1,156 @@
+{
+  "company": {
+    "name": "Tanishka",
+    "subName": "Engineering Works",
+    "tagline": "Precision Conventional Machining & Heavy Fabrication",
+    "heroTitle": "Built for Strength.",
+    "heroHighlight": "Engineered for Precision.",
+    "heroDescription": "A Bhiwadi-based conventional machining workshop delivering lathe turning, milling, slotting, surface grinding, and fabrication—dimensionally checked and built for reliable fitment in your plant.",
+    "topAddress": "Khasra No. 231, Main Road Khijuriwas, Bhiwadi, Rajasthan",
+    "fullAddress": "Khasra No. 231, Main Road Khijuriwas, Bhiwadi, Rajasthan - 301018",
+    "workingHours": "Mon - Sat: 9:00 AM - 7:00 PM",
+    "phoneDisplay": "+91 7742534008",
+    "phoneLink": "+917742534008",
+    "whatsappNumber": "917727878227",
+    "email": "harshyadav.tew@gmail.com",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khasra+No.+231+Main+Road+Khijuriwas+Bhiwadi+Rajasthan+301018"
+  },
+  "images": {
+    "hero": "/images/hero.jpg"
+  },
+  "metrics": [
+    { "value": "12+", "label": "Years of Workshop Experience", "highlight": true },
+    { "value": "5+", "label": "In-House Workshop Machines", "highlight": false },
+    { "value": "±0.01 mm", "label": "Typical Grinding Tolerance (job dependent)", "highlight": false },
+    { "value": "100%", "label": "Micrometer Inspected Parts", "highlight": true }
+  ],
+  "services": [
+    {
+      "icon": "fa-solid fa-arrows-rotate",
+      "title": "Lathe Machine Work",
+      "description": "Long-bed turning for shafts, rollers, and bushes—straight, stepped, and taper profiles; facing, boring, and metric/UNC threading to drawing or sample, with pre-dispatch size check."
+    },
+    {
+      "icon": "fa-solid fa-sliders",
+      "title": "Slotter Machine Work",
+      "description": "Vertical slotting for internal keyways, splines, and blind slots in hubs, gears, pulleys, and couplings. Depth and width held for correct key/seal fit without rework at assembly."
+    },
+    {
+      "icon": "fa-solid fa-gear",
+      "title": "Milling Machine Work",
+      "description": "Face milling, pocketing, T-slots, and external keyways on blocks and shafts; indexing work including spur-gear tooth milling from your drawing, sample, or worn part."
+    },
+    {
+      "icon": "fa-solid fa-layer-group",
+      "title": "Surface Grinder Finishing",
+      "description": "Fine flat grinding for dies, blades, liners, parallels, and wear plates—parallelism and surface finish suited to assembly and sliding contact, verified before handover."
+    },
+    {
+      "icon": "fa-solid fa-industry",
+      "title": "Heavy Metal Fabrication",
+      "description": "Custom frames, beds, skids, hoppers, and structural weldments in MS and alloy plate—layout, welding (MIG/ARC), and machining so fabricated parts meet line-up and mounting requirements."
+    },
+    {
+      "icon": "fa-solid fa-wrench",
+      "title": "Machinery Repair & Spares",
+      "description": "Breakdown and maintenance support: reverse-engineering worn shafts, pins, bushings, and sprockets from sample; repair or build-to-print spares to reduce machine downtime."
+    }
+  ],
+  "projects": [
+    {
+      "id": "lathe-shaft",
+      "title": "Heavy Lathe Turning & Shaft Work",
+      "machine": "Lathe Machine",
+      "category": "lathe",
+      "specs": "Material: EN8 / EN24 | Length capacity up to 3000 mm | OD turning, bore & threading",
+      "shortDesc": "Drive shafts, line rollers, and mating bushes turned to length and diameter for smooth assembly in your drive line.",
+      "fullDesc": "We machine power transmission and process rolls from solid bar or forging—centre turning, step diameters, bore enlargement, chamfers, and external threads (metric/UNC) as per drawing or sample. Runout and bearing-seat sizes are checked with micrometer/vernier before dispatch so your coupling, bearing, or pulley fits without site machining.",
+      "image": "/images/lathe.jpg"
+    },
+    {
+      "id": "slotter-keyway",
+      "title": "Internal Keyway & Spline Cutting",
+      "machine": "Slotter Machine",
+      "category": "slotter",
+      "specs": "Process: Vertical slotting | Internal keyways & splines | CI / MS / EN24 hubs",
+      "shortDesc": "Square and rectangular keyways cut true to width and depth for reliable torque transfer on hubs and gears.",
+      "fullDesc": "Slotting is used where internal profiles cannot be done economically on a mill—pulley bores, gear blanks, coupling hubs, and sprocket centres. We match key size to standard keys or your supplied sample, deburr edges, and verify with gauges so the key seats without hammering or excessive clearance.",
+      "image": "/images/slotter.jpg"
+    },
+    {
+      "id": "milling-gear",
+      "title": "Precision Milling & Gear Cutting",
+      "machine": "Milling Machine",
+      "category": "lathe",
+      "specs": "Materials: MS, EN24, Cast Iron | Face milling, T-slots, external keys | Index gear cutting",
+      "shortDesc": "Flats, slots, and gear teeth on blocks and shafts when you need location faces and drive features in one job.",
+      "fullDesc": "Universal milling supports preparation of mounting faces, external keyways on shaft ends, T-slotting on machine tables and fixtures, and spur-gear teeth by indexing from your module/tooth count or old gear. Suitable for one-off repair parts and small batches where CNC setup is not justified.",
+      "image": "/images/milling.jpg"
+    },
+    {
+      "id": "surface-grind",
+      "title": "Precision Surface Grinding",
+      "machine": "Surface Grinder",
+      "category": "slotter",
+      "specs": "Flatness target: ±0.01 mm (job dependent) | Parallel faces | Hardened & tool steel",
+      "shortDesc": "Ground contact faces for dies, blades, and plates that must sit flat and parallel under load.",
+      "fullDesc": "Surface grinding removes stock after heat treatment or rough machining and brings opposite faces parallel with a controlled finish. Typical work includes die shoes, shear/knife blades, wear liners, and reference parallels. Parts are checked for flatness and thickness variation so they bolt down without shimming or rocking.",
+      "image": "/images/grinding.jpg"
+    },
+    {
+      "id": "fab-frame",
+      "title": "Heavy Structural Machine Frame",
+      "machine": "Heavy Fabrication",
+      "category": "fabrication",
+      "specs": "Base: IS 2062 MS | Welding: ARC / MIG | Layout, jig & post-weld machining available",
+      "shortDesc": "Machine bases and structural frames welded square and drilled or machined for equipment mounting.",
+      "fullDesc": "We fabricate bases, skids, guards, and support frames from cut plate and structural sections—tacked, fully welded, and ground where needed. Mounting pads can be machined or drilled in-house so motors, pumps, or your machine column align to your floor fixings. Suited to plant upgrades, replacements, and custom line layouts.",
+      "image": "/images/fabrication.jpg"
+    },
+    {
+      "id": "rollers-pins",
+      "title": "Custom Industrial Rollers & Pins",
+      "machine": "Custom Spares",
+      "category": "fabrication",
+      "specs": "EN8 / SS304 | Turn → mill → grind as required | Batch or single piece",
+      "shortDesc": "Conveyor rollers, hinge pins, and wear pins rebuilt or made new to keep material handling running.",
+      "fullDesc": "Many spares need more than one process—journal turning, end-face milling, keyway or cross-hole, then grind for roundness or surface finish. We handle conveyor rollers, pivot pins, latch pins, and small hardened shafts from your broken sample or sketch. Multi-step jobs stay in one workshop to save coordination time during breakdowns.",
+      "image": "/images/spares.jpg"
+    }
+  ],
+  "machinery": [
+    { "name": "Heavy-Duty Lathe Machines", "capability": "Long-length OD/ID turning, facing, threading" },
+    { "name": "Vertical Slotter Machine", "capability": "Internal keyways, splines, blind slots" },
+    { "name": "Universal Milling Machine", "capability": "Face/slot milling, T-slots, indexed gears" },
+    { "name": "Surface Grinder Machine", "capability": "Precision parallel faces & thickness control" },
+    { "name": "Radial Drill & Welding Setup", "capability": "Hole drilling, MIG/ARC fabrication support" }
+  ],
+  "aboutHighlights": [
+    {
+      "title": "Micrometer & Vernier Quality Check",
+      "description": "Critical diameters, keyway widths, and ground faces are measured and confirmed before parts leave the workshop."
+    },
+    {
+      "title": "All Industrial Metals Handled",
+      "description": "Routine job work in MS, EN8, EN24, cast iron, brass, and aluminium—as called out on your drawing or sample."
+    },
+    {
+      "title": "Urgent Breakdown & Sample-to-Part Support",
+      "description": "Single-piece and emergency repairs welcome; we can work from your worn part, sketch, or reference photographs when formal drawings are not available."
+    }
+  ],
+  "copy": {
+    "servicesIntro": "Conventional machining and in-house fabrication for industrial shafts, gears, frames, and maintenance spares—quoted against your drawing, sample, or clear written specification.",
+    "aboutIntro": "We support single-piece jobs, urgent breakdown work, and small-batch production. Share a sample component, approved drawing, or measured sketch and we manufacture ready-to-fit parts with documented size checks before dispatch.",
+    "contactIntro": "Share your requirement, reference photographs, or drawing details by phone, WhatsApp, or the inquiry form. We respond during workshop hours (Mon–Sat, 9:00 AM–7:00 PM).",
+    "projectsIntro": "Representative machining and fabrication work carried out in our Bhiwadi workshop.",
+    "formNote": "Fields marked with * are required. After validation, your inquiry opens in WhatsApp with the details pre-filled."
+  },
+  "serviceOptions": [
+    "Lathe Machine Work (Turning / Boring)",
+    "Slotter Machine Work (Keyway / Spline)",
+    "Milling Machine Work",
+    "Surface Grinder Finishing",
+    "Heavy Metal Fabrication / Repair"
+  ]
+}
