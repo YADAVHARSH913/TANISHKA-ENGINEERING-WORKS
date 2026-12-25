@@ -1,18 +1,19 @@
-# Builds the React app and publishes static files for Hostinger (teworks.in).
-# Hostinger must deploy the `hostinger` branch (repo root = built site), OR use FTP secrets below.
+# Builds React app and commits static files to /web for Hostinger Git (main branch).
 
 name: Deploy teworks.in
 
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'web/**'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-and-publish-branch:
+  build-for-hostinger:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -29,7 +30,22 @@ jobs:
           npm ci
           npm run build
 
-      - name: Publish dist to hostinger branch
+      - name: Copy build into web/
+        run: |
+          rm -rf web
+          mkdir -p web
+          cp -r dist/* web/
+
+      - name: Commit web/ for Hostinger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web
+          git diff --staged --quiet && echo "No web changes" && exit 0
+          git commit -m "chore: update production build in web/ for teworks.in"
+          git push
+
+      - name: Publish dist to hostinger branch (optional)
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: dist
@@ -37,23 +53,3 @@ jobs:
           single-commit: true
           clean: true
           commit-message: Deploy production build for teworks.in
-
-  # Optional: uncomment and add GitHub repo secrets FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
-  # (Hostinger hPanel → FTP Accounts). Then deploy runs to public_html automatically.
-  #
-  # ftp-deploy:
-  #   needs: build-and-publish-branch
-  #   runs-on: ubuntu-latest
-  #   if: github.ref == 'refs/heads/main'
-  #   steps:
-  #     - uses: actions/checkout@v4
-  #       with:
-  #         ref: hostinger
-  #     - name: FTP upload
-  #       uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-  #       with:
-  #         server: ${{ secrets.FTP_SERVER }}
-  #         username: ${{ secrets.FTP_USERNAME }}
-  #         password: ${{ secrets.FTP_PASSWORD }}
-  #         local-dir: ./
-  #         server-dir: /public_html/
