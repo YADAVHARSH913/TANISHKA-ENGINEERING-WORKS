@@ -1,0 +1,55 @@
+# Builds React app and commits static files to /web for Hostinger Git (main branch).
+
+name: Deploy teworks.in
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'web/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-for-hostinger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install and build
+        run: |
+          npm ci
+          npm run build
+
+      - name: Copy build into web/
+        run: |
+          rm -rf web
+          mkdir -p web
+          cp -r dist/* web/
+
+      - name: Commit web/ for Hostinger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web
+          git diff --staged --quiet && echo "No web changes" && exit 0
+          git commit -m "chore: update production build in web/ for teworks.in"
+          git push
+
+      - name: Publish dist to hostinger branch (optional)
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: dist
+          branch: hostinger
+          single-commit: true
+          clean: true
+          commit-message: Deploy production build for teworks.in
