@@ -45,6 +45,6 @@ export function scrollToSection(sectionId, { updateHash = true, behavior = 'smoo
 export function applyInitialHashScroll() {
   const hash = window.location.hash.replace('#', '');
   if (!hash) return;
-  const valid = ['home', 'services', 'projects', 'about', 'contact'].includes(hash);
+  const valid = ['home', 'workshop', 'services', 'process', 'projects', 'about', 'contact'].includes(hash);
   scrollToSection(valid ? hash : 'home', { updateHash: valid, behavior: 'auto' });
 }

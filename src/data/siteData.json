@@ -5,24 +5,99 @@
     "tagline": "Precision Conventional Machining & Heavy Fabrication",
     "heroTitle": "Built for Strength.",
     "heroHighlight": "Engineered for Precision.",
-    "heroDescription": "A Bhiwadi-based conventional machining workshop delivering lathe turning, milling, slotting, surface grinding, and fabrication—dimensionally checked and built for reliable fitment in your plant.",
+    "heroDescription": "A Bhiwadi machining workshop for lathe turning, milling, slotting, surface grinding, and fabrication. Every job is handled with the support of 25 years of maintenance-line experience, and parts are checked before they leave the floor.",
     "topAddress": "Khasra No. 231, Main Road Khijuriwas, Bhiwadi, Rajasthan",
     "fullAddress": "Khasra No. 231, Main Road Khijuriwas, Bhiwadi, Rajasthan - 301018",
     "workingHours": "Mon - Sat: 9:00 AM - 7:00 PM",
     "phoneDisplay": "+91 7742534008",
     "phoneLink": "+917742534008",
     "whatsappNumber": "917727878227",
+    "whatsappDisplay": "+91 7727878227",
     "email": "harshyadav.tew@gmail.com",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khasra+No.+231+Main+Road+Khijuriwas+Bhiwadi+Rajasthan+301018"
   },
   "images": {
-    "hero": "/images/hero.jpg"
+    "hero": "/images/slide-gate-open.jpg"
   },
+  "heroSlides": [
+    { "image": "/images/slide-gate-open.jpg", "alt": "Open workshop gate with Tanishka Engineering Works signboard", "label": "Workshop Gate" },
+    { "image": "/images/slide-lathe.jpg", "alt": "Long-bed lathe machine in the workshop", "label": "Lathe Machine" },
+    { "image": "/images/slide-grinder.jpg", "alt": "Surface grinding machine", "label": "Surface Grinder" },
+    { "image": "/images/slide-drill.jpg", "alt": "Pillar drilling machine", "label": "Drilling Machine" },
+    { "image": "/images/slide-workshop.jpg", "alt": "Inside view of the machining workshop", "label": "Workshop Floor" }
+  ],
+  "workshopSlides": [
+    {
+      "image": "/images/slide-gate-closed.jpg",
+      "kicker": "Exterior",
+      "title": "Workshop gate and signboard",
+      "caption": "Front gate of Tanishka Engineering Works on Main Road Khijuriwas, with the workshop board and contact numbers."
+    },
+    {
+      "image": "/images/slide-gate-open.jpg",
+      "kicker": "Entrance",
+      "title": "Open gate into the workshop",
+      "caption": "The entrance opens straight into the covered machining bay where job work is received and dispatched."
+    },
+    {
+      "image": "/images/slide-gate-inside.jpg",
+      "kicker": "Entry view",
+      "title": "Looking in from the gate",
+      "caption": "From the gate you can see the drill, bench, and milling bay laid out under the workshop roof."
+    },
+    {
+      "image": "/images/slide-workshop.jpg",
+      "kicker": "Shop floor",
+      "title": "Inside the machining workshop",
+      "caption": "Open floor space for machine setup, job handling, and inspection before parts leave the shop."
+    },
+    {
+      "image": "/images/slide-lathe.jpg",
+      "kicker": "Lathe",
+      "title": "Long-bed lathe machine",
+      "caption": "Used for shaft turning, facing, boring, and threading of industrial jobs to drawing or sample."
+    },
+    {
+      "image": "/images/slide-drill.jpg",
+      "kicker": "Drilling",
+      "title": "Pillar drilling machine",
+      "caption": "Hole drilling and related operations for plates, flanges, and fabricated parts."
+    },
+    {
+      "image": "/images/slide-drill-angle.jpg",
+      "kicker": "Drilling",
+      "title": "Drill press from the side",
+      "caption": "A closer view of the drilling head, feed handles, and work table used for accurate hole work."
+    },
+    {
+      "image": "/images/slide-grinder.jpg",
+      "kicker": "Grinding",
+      "title": "Surface grinding machine",
+      "caption": "Full view of the surface grinder used for flat, parallel faces on dies, plates, and wear parts."
+    },
+    {
+      "image": "/images/slide-grinder-head.jpg",
+      "kicker": "Grinding",
+      "title": "Surface grinder wheel head",
+      "caption": "The grinding wheel and magnetic table bring thickness and finish under control after machining."
+    },
+    {
+      "image": "/images/slide-grinder-close.jpg",
+      "kicker": "Finishing",
+      "title": "Close view of the grinding head",
+      "caption": "Detail of the wheel guard and table used when a job needs a clean, true ground surface."
+    }
+  ],
   "metrics": [
-    { "value": "12+", "label": "Years of Workshop Experience", "highlight": true },
+    { "value": "25+", "label": "Years of Maintenance-Line Support", "highlight": true },
+    { "value": "02", "label": "Orders Completed", "highlight": false },
     { "value": "5+", "label": "In-House Workshop Machines", "highlight": false },
-    { "value": "±0.01 mm", "label": "Typical Grinding Tolerance (job dependent)", "highlight": false },
-    { "value": "100%", "label": "Micrometer Inspected Parts", "highlight": true }
+    { "value": "100%", "label": "Checked Before Handover", "highlight": true }
+  ],
+  "workVideos": [
+    { "src": "/videos/bench-grind.mp4", "poster": "/images/slide-grinder-close.jpg", "label": "Bench grinding a tool" },
+    { "src": "/videos/surface-grind.mp4", "poster": "/images/slide-grinder.jpg", "label": "Surface grinder on the floor" },
+    { "src": "/videos/lathe-finish.mp4", "poster": "/images/slide-lathe.jpg", "label": "Lathe finishing a turned part" }
   ],
   "services": [
     {
@@ -65,7 +140,7 @@
       "specs": "Material: EN8 / EN24 | Length capacity up to 3000 mm | OD turning, bore & threading",
       "shortDesc": "Drive shafts, line rollers, and mating bushes turned to length and diameter for smooth assembly in your drive line.",
       "fullDesc": "We machine power transmission and process rolls from solid bar or forging—centre turning, step diameters, bore enlargement, chamfers, and external threads (metric/UNC) as per drawing or sample. Runout and bearing-seat sizes are checked with micrometer/vernier before dispatch so your coupling, bearing, or pulley fits without site machining.",
-      "image": "/images/lathe.jpg"
+      "image": "/images/slide-lathe.jpg"
     },
     {
       "id": "slotter-keyway",
@@ -95,7 +170,7 @@
       "specs": "Flatness target: ±0.01 mm (job dependent) | Parallel faces | Hardened & tool steel",
       "shortDesc": "Ground contact faces for dies, blades, and plates that must sit flat and parallel under load.",
       "fullDesc": "Surface grinding removes stock after heat treatment or rough machining and brings opposite faces parallel with a controlled finish. Typical work includes die shoes, shear/knife blades, wear liners, and reference parallels. Parts are checked for flatness and thickness variation so they bolt down without shimming or rocking.",
-      "image": "/images/grinding.jpg"
+      "image": "/images/slide-grinder.jpg"
     },
     {
       "id": "fab-frame",
@@ -105,7 +180,7 @@
       "specs": "Base: IS 2062 MS | Welding: ARC / MIG | Layout, jig & post-weld machining available",
       "shortDesc": "Machine bases and structural frames welded square and drilled or machined for equipment mounting.",
       "fullDesc": "We fabricate bases, skids, guards, and support frames from cut plate and structural sections—tacked, fully welded, and ground where needed. Mounting pads can be machined or drilled in-house so motors, pumps, or your machine column align to your floor fixings. Suited to plant upgrades, replacements, and custom line layouts.",
-      "image": "/images/fabrication.jpg"
+      "image": "/images/slide-workshop.jpg"
     },
     {
       "id": "rollers-pins",
@@ -115,7 +190,7 @@
       "specs": "EN8 / SS304 | Turn → mill → grind as required | Batch or single piece",
       "shortDesc": "Conveyor rollers, hinge pins, and wear pins rebuilt or made new to keep material handling running.",
       "fullDesc": "Many spares need more than one process—journal turning, end-face milling, keyway or cross-hole, then grind for roundness or surface finish. We handle conveyor rollers, pivot pins, latch pins, and small hardened shafts from your broken sample or sketch. Multi-step jobs stay in one workshop to save coordination time during breakdowns.",
-      "image": "/images/spares.jpg"
+      "image": "/images/slide-lathe.jpg"
     }
   ],
   "machinery": [
@@ -135,15 +210,21 @@
       "description": "Routine job work in MS, EN8, EN24, cast iron, brass, and aluminium—as called out on your drawing or sample."
     },
     {
+      "title": "25 Years of Maintenance Support",
+      "description": "The person handling your job is supported by 25 years of maintenance-line experience, so worn parts, fitment, and machine-side problems are understood before machining starts."
+    },
+    {
       "title": "Urgent Breakdown & Sample-to-Part Support",
       "description": "Single-piece and emergency repairs welcome; we can work from your worn part, sketch, or reference photographs when formal drawings are not available."
     }
   ],
   "copy": {
     "servicesIntro": "Conventional machining and in-house fabrication for industrial shafts, gears, frames, and maintenance spares—quoted against your drawing, sample, or clear written specification.",
-    "aboutIntro": "We support single-piece jobs, urgent breakdown work, and small-batch production. Share a sample component, approved drawing, or measured sketch and we manufacture ready-to-fit parts with documented size checks before dispatch.",
+    "aboutIntro": "Tanishka Engineering Works takes single-piece jobs, breakdown work, and small batches. The workshop has completed 2 orders so far. Day-to-day handling is backed by 25 years of maintenance-line experience, which helps us read a worn sample, plan the machining, and hand over a part that fits.",
     "contactIntro": "Share your requirement, reference photographs, or drawing details by phone, WhatsApp, or the inquiry form. We respond during workshop hours (Mon–Sat, 9:00 AM–7:00 PM).",
+    "processIntro": "Share what you have — drawing, worn part, or sketch — and we take the job through quoting, machining, and size check.",
     "projectsIntro": "Representative machining and fabrication work carried out in our Bhiwadi workshop.",
+    "workshopIntro": "Photos from the Bhiwadi workshop: the gate, the floor, the lathe, the drill, and the surface grinder. Use the arrows or thumbnails, or let the gallery move on its own.",
     "formNote": "Fields marked with * are required. After validation, your inquiry opens in WhatsApp with the details pre-filled."
   },
   "serviceOptions": [

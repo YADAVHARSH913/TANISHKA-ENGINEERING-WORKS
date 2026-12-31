@@ -6,16 +6,25 @@ import SeoHead from './components/SeoHead';
 import TopBar from './components/TopBar';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Slideshow from './components/Slideshow';
+import BannerTicker from './components/BannerTicker';
+import WorkVideos from './components/WorkVideos';
+import WorkVideoStrip from './components/WorkVideoStrip';
 import Services from './components/Services';
+import Process from './components/Process';
 import Projects from './components/Projects';
 import About from './components/About';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import { useReveal } from './hooks/useReveal';
 
 const {
   company,
   images,
+  heroSlides,
+  workshopSlides,
+  workVideos,
   metrics,
   services,
   projects,
@@ -27,6 +36,7 @@ const {
 
 export default function App() {
   const activeSection = useActiveSection();
+  useReveal();
 
   useEffect(() => {
     applyInitialHashScroll();
@@ -55,8 +65,17 @@ export default function App() {
       <Navbar company={company} activeSection={activeSection} />
 
       <main id="main-content" tabIndex={-1}>
-        <Hero company={company} metrics={metrics} heroImage={images.hero} />
+        <Hero
+          company={company}
+          metrics={metrics}
+          heroImage={images.hero}
+          heroSlides={heroSlides}
+        />
+        <BannerTicker />
+        <Slideshow slides={workshopSlides} intro={copy.workshopIntro} />
+        <WorkVideoStrip videos={workVideos} />
         <Services services={services} intro={copy.servicesIntro} />
+        <Process intro={copy.processIntro} />
         <Projects projects={projects} intro={copy.projectsIntro} />
         <About
           company={company}
@@ -74,6 +93,7 @@ export default function App() {
       </main>
 
       <Footer company={company} />
+      <WorkVideos videos={workVideos} />
       <FloatingWhatsApp whatsappNumber={company.whatsappNumber} />
     </>
   );

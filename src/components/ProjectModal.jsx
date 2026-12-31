@@ -31,8 +31,14 @@ export default function ProjectModal({ project, onClose }) {
   if (!project) return null;
 
   const modal = (
-    <div className="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <div className="modal-box">
+    <div
+      className="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      onClick={onClose}
+    >
+      <div className="modal-box" onClick={(e) => e.stopPropagation()}>
         <div className="modal-img">
           <img src={resolveImage(project.image)} alt={project.title} />
           <button

@@ -24,7 +24,7 @@ export default function Projects({ projects, intro }) {
   return (
     <section id="projects" className="section section-alt">
       <div className="container">
-        <div className="projects-top">
+        <div className="projects-top reveal">
           <div>
             <span className="section-tag">Our Portfolio</span>
             <h2>Workshop & Machining Gallery</h2>
@@ -56,7 +56,7 @@ export default function Projects({ projects, intro }) {
           {visible.map((p) => (
             <article
               key={p.id}
-              className="project-card"
+              className="project-card reveal"
               tabIndex={0}
               role="button"
               aria-label={`View details: ${p.title}`}

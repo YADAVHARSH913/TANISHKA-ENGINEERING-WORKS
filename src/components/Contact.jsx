@@ -74,20 +74,14 @@ export default function Contact({ company, serviceOptions, whatsappNumber, intro
       details: form.details.trim(),
     });
 
-    const opened = window.open(
-      buildWhatsAppHref(whatsappNumber, message),
-      '_blank',
-      'noopener,noreferrer',
-    );
-
-    if (!opened) {
-      setErrors({
-        form:
-          'Your browser blocked the pop-up window. Please allow pop-ups for this site, or use the Direct Chat on WhatsApp button on the left.',
-      });
-      setSubmitting(false);
-      return;
-    }
+    const waUrl = buildWhatsAppHref(whatsappNumber, message);
+    const link = document.createElement('a');
+    link.href = waUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
 
     setSuccess(true);
     setForm({ ...EMPTY, service: form.service || defaultService });
@@ -104,7 +98,7 @@ export default function Contact({ company, serviceOptions, whatsappNumber, intro
   return (
     <section id="contact" className="section section-alt">
       <div className="container contact-grid">
-        <div className="contact-info">
+        <div className="contact-info reveal">
           <span className="section-tag">Get In Touch</span>
           <h2>Request a Quote or Visit Workshop</h2>
           <p>{intro}</p>
@@ -141,6 +135,18 @@ export default function Contact({ company, serviceOptions, whatsappNumber, intro
 
             <div className="contact-row">
               <div className="contact-icon">
+                <i className="fa-brands fa-whatsapp" aria-hidden="true" />
+              </div>
+              <div>
+                <h4>WhatsApp</h4>
+                <a href={waChat} target="_blank" rel="noopener noreferrer">
+                  {company.whatsappDisplay}
+                </a>
+              </div>
+            </div>
+
+            <div className="contact-row">
+              <div className="contact-icon">
                 <i className="fa-solid fa-envelope" aria-hidden="true" />
               </div>
               <div>
@@ -156,7 +162,7 @@ export default function Contact({ company, serviceOptions, whatsappNumber, intro
           </a>
         </div>
 
-        <div className="form-box">
+        <div className="form-box reveal">
           <div className="form-header">
             <h3>Send Your Job Inquiry</h3>
             <p>{formNote}</p>
@@ -187,7 +193,7 @@ export default function Contact({ company, serviceOptions, whatsappNumber, intro
                   type="text"
                   name="name"
                   autoComplete="name"
-                  placeholder="e.g. Rajesh Kumar"
+                  placeholder="e.g. Harsh"
                   value={form.name}
                   onChange={update('name')}
                   onBlur={blur('name')}

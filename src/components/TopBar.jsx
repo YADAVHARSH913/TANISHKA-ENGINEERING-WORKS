@@ -26,6 +26,13 @@ export default function TopBar({ company }) {
             <a href={`tel:${company.phoneLink}`}>
               <i className="fa-solid fa-phone" aria-hidden="true" /> {company.phoneDisplay}
             </a>
+            <a
+              href={`https://wa.me/${company.whatsappNumber}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="fa-brands fa-whatsapp" aria-hidden="true" /> WhatsApp
+            </a>
             <a href={`mailto:${company.email}`}>
               <i className="fa-solid fa-envelope" aria-hidden="true" /> {company.email}
             </a>

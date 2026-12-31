@@ -3,6 +3,7 @@ import SectionLink from './SectionLink';
 
 const NAV = [
   { to: '#home', label: 'Home' },
+  { to: '#workshop', label: 'Photos' },
   { to: '#services', label: 'Services' },
   { to: '#projects', label: 'Our Work' },
   { to: '#about', label: 'Workshop' },
