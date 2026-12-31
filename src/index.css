@@ -1043,6 +1043,12 @@ a:focus:not(:focus-visible) {
   text-align: center;
 }
 
+.footer-credit {
+  display: block;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
 /* Floating WhatsApp */
 .floating-whatsapp {
   position: fixed;

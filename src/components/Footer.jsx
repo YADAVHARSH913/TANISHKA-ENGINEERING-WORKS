@@ -40,6 +40,7 @@ export default function Footer({ company }) {
       <div className="container">
         <p className="footer-copy">
           &copy; {year} {company.name} {company.subName}. All rights reserved.
+          <span className="footer-credit">Website by Harsh</span>
         </p>
       </div>
     </footer>
